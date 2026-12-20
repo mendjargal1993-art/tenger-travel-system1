@@ -1,0 +1,21 @@
+# Нууц файлуудыг интернет (GitHub гэх мэт) рүү хуулахгүй
+.env
+.env.*
+!.env.example
+
+# Нууц түлхүүр болон гэрчилгээ
+*.pem
+*.key
+
+# Түр болон үүсгэгддэг файлууд
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+.DS_Store
+*.log
+*.tmp
+*.bak
+*.swp
+.coverage
