@@ -13,14 +13,17 @@
 
 ## Интернетэд байршуулах (deploy)
 
-- Эхлүүлэх команд: `Procfile` дотор бий (`web: python server.py`).
-- Сервер `PORT` хувьсагчийг автоматаар уншина.
-- `.env` файл GitHub руу ордоггүй. Тиймээс платформын **Environment variables** хэсэгт дараах 5 утгыг нэмнэ:
+- Render дээр **New + → Web Service** гэж сонгоод GitHub repository-оо холбоно.
+- **Build Command:** `pip install -r requirements.txt`
+- **Start Command:** `python server.py`
+- Сервер Render-ээс өгсөн `PORT`-ыг уншиж `0.0.0.0` хаягаар сонсоно.
+- `.env` файл байх шаардлагагүй. Байгаа бол дотоодод ашиглана; Render дээр **Environment → Environment Variables** хэсэгт утгуудыг тохируулна. Түлхүүрүүдийг GitHub руу оруулахгүй.
+- **Заавал тохируулах орчны хувьсагчид:**
   - `SUPABASE_URL`
   - `SUPABASE_ANON_KEY`: `sb_publishable_...` түлхүүр
   - `SUPABASE_SECRET_KEY`: `sb_secret_...` түлхүүр
   - `OPENAI_API_KEY`
-  - `CHIMEGE_TOKEN`: Chimege яриаг бичвэр болгох API токен
+- Микрофон ашиглахад `CHIMEGE_TOKEN` нэмнэ. Нууц үг сэргээхэд `ADMIN_RECOVERY_CODE` нэмнэ.
 
 ## Анх удаа тохируулах
 
